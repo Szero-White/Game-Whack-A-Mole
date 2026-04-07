@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whack A Mole - Đập Chuột</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔨 WHACK A MOLE 🐭</h1>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-label">Điểm:</span>
+                    <span id="score" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Thời gian:</span>
+                    <span id="timer" class="stat-value">30</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Màn:</span>
+                    <span id="level" class="stat-value">1</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-info">
+            <p id="info-text" class="info-text">Chuẩn bị bắt đầu...</p>
+        </div>
+
+        <div class="game-board">
+            <div class="hole hole-1"></div>
+            <div class="hole hole-2"></div>
+            <div class="hole hole-3"></div>
+            <div class="hole hole-4"></div>
+            <div class="hole hole-5"></div>
+            <div class="hole hole-6"></div>
+            <div class="hole hole-7"></div>
+            <div class="hole hole-8"></div>
+            <div class="hole hole-9"></div>
+        </div>
+
+        <div class="controls">
+            <button id="startBtn" class="btn btn-start">CHƠI</button>
+            <button id="resetBtn" class="btn btn-reset" disabled>LÀM LẠI</button>
+        </div>
+
+        <div class="instructions">
+            <h3>📋 Hướng Dẫn:</h3>
+            <ul>
+                <li>✅ Đập chuột <span class="mole-real">nâu</span> +10 điểm</li>
+                <li>❌ Đập chuột <span class="mole-fake">xám</span> -5 điểm</li>
+                <li>⚡ Tốc độ tăng sau mỗi màn</li>
+                <li>🏆 BOSS ROUND ở màn cuối - Hãy chuẩn bị!</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
